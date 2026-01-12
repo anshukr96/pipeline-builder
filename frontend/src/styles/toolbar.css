@@ -1,0 +1,36 @@
+/* Toolbar Styles */
+.pipeline-toolbar {
+    padding: 10px;
+}
+
+.toolbar-nodes-container {
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.draggable-node {
+    cursor: grab;
+    min-width: 80px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    border-radius: 8px;
+    background-color: #1C2536;
+    justify-content: center;
+    flex-direction: column;
+    transition: all 0.2s ease;
+}
+
+.draggable-node:hover {
+    background-color: #2a3f5f;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.draggable-node-label {
+    color: #fff;
+    font-size: 0.875rem;
+    font-weight: 500;
+}

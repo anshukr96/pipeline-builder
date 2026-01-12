@@ -1,0 +1,9 @@
+/* Merge Node Styles */
+.merge-node {
+    /* Add any merge-specific styles here */
+}
+
+.merge-node-description {
+    text-align: center;
+    color: #aaa;
+}

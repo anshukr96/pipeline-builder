@@ -1,0 +1,18 @@
+/* Note Node Styles */
+.note-node {
+    background: #fef3c7;
+    color: #1f2937;
+    border: none;
+}
+
+.note-node .base-node-header {
+    color: #92400e;
+    border-bottom-color: #fde68a;
+}
+
+.note-node textarea.note-textarea {
+    background: transparent;
+    border: none;
+    color: #1f2937;
+    min-height: 60px;
+}

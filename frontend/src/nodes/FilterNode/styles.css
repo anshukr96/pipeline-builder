@@ -1,0 +1,9 @@
+/* Filter Node Styles */
+.filter-node {
+    /* Add any filter-specific styles here */
+}
+
+.filter-node-info {
+    font-size: 0.7em;
+    color: #aaa;
+}

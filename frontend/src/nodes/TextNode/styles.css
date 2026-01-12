@@ -1,0 +1,10 @@
+/* Text Node Styles */
+.text-node {
+    /* Add any text-specific styles here */
+}
+
+.text-node textarea.nodrag {
+    resize: none;
+    overflow: hidden;
+    min-height: 38px;
+}
